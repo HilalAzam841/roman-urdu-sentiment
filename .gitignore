@@ -1,0 +1,5 @@
+__pycache__/
+models/ckpt_*/
+models/transformer/
+.ipynb_checkpoints/
+.venv/
